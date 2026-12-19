@@ -5,10 +5,8 @@ day of driving in under a minute and export a mileage claim that matches an
 existing spreadsheet layout.
 
 - Distances are in kilometres, taken from odometer readings. No GPS tracking.
-- Canon (10851 Shellbridge Way, Richmond, BC) is the Office. Home <-> Office
-  legs are commute and not claimable. A Home <-> customer leg is claimable
+- Home <-> Office legs are commute and not claimable. A Home <-> customer leg is claimable
   only for the distance beyond the Home <-> Office distance (23 km).
-- The home address is shown in full on reports.
 
 ## Status
 
